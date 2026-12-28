@@ -278,7 +278,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
 }
 .btn:active{transform:translateY(1px) scale(.99)}
 .btn svg{width:19px;height:19px;flex:none}
-.btn:focus-visible,.lang-tab:focus-visible,.theme-btn:focus-visible,.icon-copy-btn:focus-visible,.faq summary:focus-visible,.text-link:focus-visible,.meta-link:focus-visible{
+.btn:focus-visible,.lang-tab:focus-visible,.theme-btn:focus-visible,.icon-copy-btn:focus-visible,.faq summary:focus-visible,.text-link:focus-visible,.meta-link:focus-visible,.guide-banner:focus-visible{
   outline:3px solid var(--accent);outline-offset:2px;
 }
 .ticket .btn:focus-visible{outline-color:#9db0ff}
@@ -354,6 +354,25 @@ h1,h2,h3,p,ul,ol{margin-top:0}
 .callout h3{margin:0 0 4px;font-size:1.04rem;letter-spacing:-.01em;line-height:1.35;word-break:keep-all}
 .callout p{margin:0;color:var(--ink-2);font-size:.94rem;word-break:keep-all}
 
+/* Guide banner (troubleshoot) */
+.guide-banner{
+  display:flex;align-items:center;gap:14px;margin-top:14px;
+  padding:16px 18px;border-radius:18px;text-decoration:none;color:inherit;
+  background:var(--bg-2);border:1px solid var(--line-strong);
+  transition:border-color .18s ease, background .18s ease, transform .15s ease;
+}
+.guide-banner:hover{border-color:var(--accent);background:var(--accent-soft)}
+.guide-banner:active{transform:translateY(1px)}
+.guide-banner-icon{
+  flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);
+}
+.guide-banner-icon svg{width:21px;height:21px}
+.guide-banner-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.guide-banner-text strong{font-size:1rem;letter-spacing:-.01em;line-height:1.35}
+.guide-banner-text span{font-size:.9rem;color:var(--ink-2);word-break:keep-all}
+.guide-banner-arrow{flex:none;margin-left:auto;font-weight:800;color:var(--accent);font-size:1.2rem}
+
 /* Exchange */
 .exchange-panel{
   background:var(--bg-2);border:1px solid var(--line);border-radius:28px;
@@ -409,6 +428,25 @@ h1,h2,h3,p,ul,ol{margin-top:0}
 @keyframes shimmer{to{background-position:-200% 0}}
 .list-disclaimer{margin:16px 0 0;padding-top:13px;border-top:1px dashed var(--line);color:var(--muted);font-size:.8rem;line-height:1.55;word-break:keep-all}
 
+/* Featured 24h rule + section */
+.featured-rule{
+  display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:12px 0 0;
+  padding:12px 14px;border-radius:14px;
+  background:var(--amber-bg);border:1px solid var(--amber-line);
+  font-size:.9rem;font-weight:700;color:var(--ink);word-break:keep-all;
+}
+.featured-rule-badge{
+  flex:none;display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;
+  background:var(--ink);color:var(--bg);font-family:var(--font-mono);font-size:.66rem;font-weight:800;letter-spacing:.05em;line-height:1.2;
+}
+.featured-block{margin-top:22px;padding:16px;border-radius:20px;background:var(--amber-bg);border:1px solid var(--amber-line)}
+.featured-block[hidden]{display:none}
+.featured-block .list-head{margin:0 0 12px}
+.featured-star{color:var(--amber)}
+.featured-note{margin:12px 0 0;color:var(--muted);font-size:.78rem;line-height:1.5;word-break:keep-all}
+.code-card.featured{background:var(--bg-2);border-color:var(--amber-line)}
+.chip-featured{background:var(--ink);color:var(--bg)}
+
 /* FAQ */
 .faq{border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line)}
@@ -451,6 +489,8 @@ h1,h2,h3,p,ul,ol{margin-top:0}
 @media (max-width:860px){
   .steps{grid-template-columns:1fr}
 }
+/* EN / JA: keep-all blocks line breaks in Japanese — wrap naturally outside Korean */
+html:not([lang="ko"]) body *{word-break:normal}
 @media (max-width:700px){
   .code-list{grid-template-columns:1fr}
 }
@@ -588,6 +628,16 @@ h1,h2,h3,p,ul,ol{margin-top:0}
           <p data-i18n="warnBody">48시간이 지나면 초대코드를 입력할 수 없습니다. 가입하자마자 바로 입력하세요. 이 코드는 선착순이며 남은 횟수(26회)가 소진되면 마감됩니다. 토큰이 '무제한'이라는 뜻이 아닙니다.</p>
         </div>
       </aside>
+      <a class="guide-banner" href="troubleshoot.html">
+        <span class="guide-banner-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.35-1 .9-1 1.7"/><path d="M12 17h.01"/></svg>
+        </span>
+        <span class="guide-banner-text">
+          <strong data-i18n="guideTitle">오류·48시간 해결</strong>
+          <span data-i18n="guideBody">48시간이 지났거나 초대코드를 입력했는데 안 되나요? 원인 4가지와 Muse vs ChatGPT 비교를 확인하세요.</span>
+        </span>
+        <span class="guide-banner-arrow" aria-hidden="true">→</span>
+      </a>
     </div>
   </section>
 
@@ -607,6 +657,10 @@ h1,h2,h3,p,ul,ol{margin-top:0}
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
               <span data-i18n="exPrivacy">개인정보(이름·이메일·연락처)는 적지 마세요. 코드와 남은 횟수만 남기면 됩니다.</span>
             </p>
+            <p class="featured-rule">
+              <span class="featured-rule-badge">FEATURED 24H</span>
+              <span data-i18n="featuredRule">가입 48시간 이내라 먼저 6ZMULE을 입력하신 분은 등록 시 체크해 주시면 Featured 상단(24시간)에 먼저 올려 드려요!</span>
+            </p>
           </div>
           <div class="cta-actions">
             <a class="btn btn-primary" id="submit-issue-link" href="https://github.com/blumarvl-lab/muse-code-hub/issues/new?template=submit-code.yml" target="_blank" rel="noopener noreferrer">
@@ -618,6 +672,14 @@ h1,h2,h3,p,ul,ol{margin-top:0}
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
           </div>
+        </div>
+        <div class="featured-block" id="featured-block" hidden>
+          <div class="list-head">
+            <h3><span class="featured-star" aria-hidden="true">★</span> <span data-i18n="featuredTitle">Featured · 24시간 상단 노출</span></h3>
+            <span class="list-count" id="featured-count" aria-live="polite"></span>
+          </div>
+          <ul class="code-list" id="featured-list"></ul>
+          <p class="featured-note" data-i18n="featuredNote">* 제출자가 직접 체크한 코드입니다. 제출 시점부터 24시간 동안 상단에 노출되고, 24시간이 지나면 아래 일반 목록으로 내려갑니다.</p>
         </div>
         <div class="list-head">
           <h3 data-i18n="listTitle">교환소에 등록된 코드</h3>
@@ -660,6 +722,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
     <p data-i18n="footerDisclaimer">이 페이지는 Meta Muse와 공식적으로 관련이 없는 개인 운영 페이지입니다.</p>
     <div class="footer-meta">
       <span data-i18n="footerUpdated">업데이트 2026-12-28</span>
+      <a href="troubleshoot.html" data-i18n="footerTroubleshoot">오류·48시간 해결</a>
       <a href="https://github.com/blumarvl-lab/muse-code-hub" target="_blank" rel="noopener noreferrer" data-i18n="footerGitHub">GitHub 저장소</a>
     </div>
   </div>
@@ -718,12 +781,18 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       step3Body: '코드를 붙여넣고 확인을 누르면 나와 가입한 분 모두에게 10억 Muse 토큰이 지급됩니다.',
       warnTitle: '꼭 확인하세요 — 가입 후 48시간 이내',
       warnBody: "48시간이 지나면 초대코드를 입력할 수 없습니다. 가입하자마자 바로 입력하세요. 이 코드는 선착순이며 남은 횟수(26회)가 소진되면 마감됩니다. 토큰이 '무제한'이라는 뜻이 아닙니다.",
+      guideTitle: '오류·48시간 해결',
+      guideBody: '48시간이 지났거나 초대코드를 입력했는데 안 되나요? 원인 4가지와 Muse vs ChatGPT 비교를 확인하세요.',
       exEyebrow: 'CODE EXCHANGE',
       exTitle: '다른 사람 코드도 함께 올리는 교환소',
       exDesc: '내 초대코드도 올려 두고, 다른 분들이 공유한 코드도 함께 확인하세요. 6ZMULE은 항상 맨 위에 고정되어 있습니다.',
       exNotice: '이슈로 코드·남은 횟수를 남기면 확인 후 아래 목록에 추가됩니다.',
       exHowTo: "'Submit your code' 버튼을 누르면 GitHub 이슈 양식(Invite code · Uses left · Note)이 열립니다. GitHub 계정으로 바로 작성할 수 있어요.",
       exPrivacy: '개인정보(이름·이메일·연락처)는 적지 마세요. 코드와 남은 횟수만 남기면 됩니다.',
+      featuredRule: '가입 48시간 이내라 먼저 6ZMULE을 입력하신 분은 등록 시 체크해 주시면 Featured 상단(24시간)에 먼저 올려 드려요!',
+      featuredTitle: 'Featured · 24시간 상단 노출',
+      featuredNote: '* 제출자가 직접 체크한 코드입니다. 제출 시점부터 24시간 동안 상단에 노출되고, 24시간이 지나면 아래 일반 목록으로 내려갑니다.',
+      featuredBadge: 'FEATURED · 24h',
       viewIssues: 'Issues 탭 보기',
       listTitle: '교환소에 등록된 코드',
       listLoading: '목록을 불러오는 중…',
@@ -743,6 +812,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       footerNote: '개인정보(이름·이메일·연락처)를 수집하지 않는 정적 페이지입니다. 코드 등록과 문의는 GitHub Issues로 받습니다.',
       footerDisclaimer: '이 페이지는 Meta Muse와 공식적으로 관련이 없는 개인 운영 페이지입니다.',
       footerUpdated: '업데이트 2026-12-28',
+      footerTroubleshoot: '오류·48시간 해결',
       footerGitHub: 'GitHub 저장소'
     },
     en: {
@@ -778,12 +848,18 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       step3Body: 'Paste the code and confirm — both you and the code holder receive 1 billion Muse tokens.',
       warnTitle: 'Important — within 48 hours of signing up',
       warnBody: 'After 48 hours an invite code can no longer be entered, so redeem it right after signing up. This code is first come, first served and closes once its remaining 26 uses run out. Tokens are not unlimited.',
+      guideTitle: 'Troubleshooting',
+      guideBody: 'Past 48 hours or invite code not working? Check the 4 causes and the Muse vs ChatGPT comparison.',
       exEyebrow: 'CODE EXCHANGE',
       exTitle: 'A shared exchange for everyone\u2019s codes',
       exDesc: 'Add your own invite code and browse codes shared by others. 6ZMULE always stays pinned at the top.',
       exNotice: 'Leave your code and remaining uses in an issue, and it will be added to the list below after review.',
       exHowTo: 'The “Submit your code” button opens a GitHub issue form (Invite code · Uses left · Note). Sign in with your GitHub account to post.',
       exPrivacy: 'Please do not include personal information (name, email, phone). Just your code and remaining uses.',
+      featuredRule: 'Just joined (within 48h)? If you redeemed 6ZMULE first, check the box when submitting to get a 24h Featured spot right below!',
+      featuredTitle: 'Featured · 24h top spot',
+      featuredNote: '* Self-declared by the submitter. Shown at the top for 24 hours from submission; after 24 hours it moves to the regular list below.',
+      featuredBadge: 'FEATURED · 24h',
       viewIssues: 'View Issues tab',
       listTitle: 'Codes listed in the exchange',
       listLoading: 'Loading codes…',
@@ -803,6 +879,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       footerNote: 'A static page that collects no personal data. Code submissions and questions are handled via GitHub Issues.',
       footerDisclaimer: 'This page is independently operated and is not affiliated with Meta Muse.',
       footerUpdated: 'Updated 2026-12-28',
+      footerTroubleshoot: 'Troubleshooting',
       footerGitHub: 'GitHub repository'
     },
     ja: {
@@ -838,12 +915,18 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       step3Body: 'コードを貼り付けて確認すると、あなたと招待した人の双方に10億 Museトークンが付与されます。',
       warnTitle: '重要 — 登録から48時間以内に',
       warnBody: '48時間を過ぎると招待コードは入力できなくなります。登録後すぐに入力してください。このコードは先着順で、残り26回がなくなると終了します。トークンが「無制限」という意味ではありません。',
+      guideTitle: '入力できない時',
+      guideBody: '48時間を過ぎた・招待コードが入力できないときは、4つの原因と Muse vs ChatGPT の比較を確認。',
       exEyebrow: 'CODE EXCHANGE',
       exTitle: 'みんなの招待コードも並ぶ交換所',
       exDesc: '自分の招待コードも投稿して、他の人が共有したコードも一緒に確認できます。6ZMULE は常に一番上に固定されています。',
       exNotice: 'Issue にコードと残り回数を書いて投稿すると、確認後に下のリストへ追加されます。',
       exHowTo: '「Submit your code」ボタンを押すと GitHub の Issue フォーム（Invite code・Uses left・Note）が開きます。GitHub アカウントでそのまま投稿できます。',
       exPrivacy: '個人情報（名前・メール・電話番号）は書かないでください。コードと残り回数だけで大丈夫です。',
+      featuredRule: '登録48時間以内の方へ：先に 6ZMULE を入力してくださった方は、登録時にチェックを入れると24時間 Featured 上段に掲載します！',
+      featuredTitle: 'Featured · 24時間 上段掲載',
+      featuredNote: '* 投稿者がご自身でチェックしたコードです。投稿時点から24時間だけ上段に表示され、その後は下の通常リストに移ります。',
+      featuredBadge: 'FEATURED · 24h',
       viewIssues: 'Issues タブを見る',
       listTitle: '交換所に登録されたコード',
       listLoading: '読み込み中…',
@@ -863,6 +946,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       footerNote: '個人情報（名前・メール・電話番号）を収集しない静的ページです。コードの投稿・お問い合わせは GitHub Issues で受け付けています。',
       footerDisclaimer: 'このページは Meta Muse 公式とは無関係の個人運営ページです。',
       footerUpdated: '更新 2026-12-28',
+      footerTroubleshoot: '入力できない時',
       footerGitHub: 'GitHub リポジトリ'
     }
   };
@@ -1068,9 +1152,13 @@ h1,h2,h3,p,ul,ol{margin-top:0}
   /* ---------- Exchange list (GitHub Issues) ---------- */
   var listEl = document.getElementById('code-list');
   var countEl = document.getElementById('list-count');
+  var featuredBlock = document.getElementById('featured-block');
+  var featuredListEl = document.getElementById('featured-list');
+  var featuredCountEl = document.getElementById('featured-count');
   var ISSUES_URL = 'https://github.com/' + REPO + '/issues';
-  var API_URL = 'https://api.github.com/repos/' + REPO + '/issues?state=open&labels=code&per_page=50&sort=created&direction=desc';
-  var listState = { status: 'loading', items: [] };
+  var API_URL = 'https://api.github.com/repos/' + REPO + '/issues?state=open&per_page=100&sort=created&direction=desc';
+  var FEATURED_TTL_MS = 24 * 60 * 60 * 1000;
+  var listState = { status: 'loading', items: [], featured: [] };
 
   function el(tag, cls, text){
     var n = document.createElement(tag);
@@ -1097,6 +1185,49 @@ h1,h2,h3,p,ul,ol{margin-top:0}
     return svg;
   }
 
+  function buildCard(item, isFeatured){
+    var li = el('li', 'code-card' + (isFeatured ? ' featured' : ''));
+
+    var top = el('div', 'code-card-top');
+    var codeEl = el('span', 'code-card-code', item.code);
+    var copyBtn = el('button', 'icon-copy-btn');
+    copyBtn.type = 'button';
+    copyBtn.setAttribute('aria-label', t('copyBtn') + ' ' + item.code);
+    copyBtn.appendChild(copyIconSvg());
+    copyBtn.addEventListener('click', function(){
+      copyText(item.code).then(function(ok){
+        if(ok){
+          vibrate();
+          copyBtn.classList.add('copied');
+          setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1900);
+          showToast(t('copyToast'));
+        } else {
+          showToast(t('copyFailToast'));
+        }
+      });
+    });
+    top.appendChild(codeEl);
+    top.appendChild(copyBtn);
+    li.appendChild(top);
+
+    var meta = el('div', 'code-card-meta');
+    if(isFeatured){
+      meta.appendChild(el('span', 'chip chip-featured', t('featuredBadge')));
+    }
+    if(item.uses != null && !isNaN(item.uses)){
+      meta.appendChild(el('span', 'chip', t('usesLabel') + ' ' + item.uses));
+    }
+    meta.appendChild(el('span', 'meta-date', item.dateText));
+    var link = el('a', 'meta-link', t('viewIssue') + ' ↗');
+    link.href = item.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    meta.appendChild(link);
+    li.appendChild(meta);
+
+    return li;
+  }
+
   function renderList(){
     if(!listEl) return;
 
@@ -1104,6 +1235,7 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       listEl.setAttribute('aria-busy', 'true');
       if(countEl) countEl.textContent = t('listLoading');
       listEl.innerHTML = '';
+      if(featuredBlock) featuredBlock.hidden = true;
       for(var s = 0; s < 2; s++){
         var sk = el('li', 'skeleton');
         sk.setAttribute('aria-hidden', 'true');
@@ -1114,6 +1246,8 @@ h1,h2,h3,p,ul,ol{margin-top:0}
 
     listEl.setAttribute('aria-busy', 'false');
     listEl.innerHTML = '';
+    if(featuredListEl) featuredListEl.innerHTML = '';
+    if(featuredBlock) featuredBlock.hidden = true;
 
     if(listState.status === 'error'){
       if(countEl) countEl.textContent = '';
@@ -1128,57 +1262,52 @@ h1,h2,h3,p,ul,ol{margin-top:0}
       return;
     }
 
-    if(listState.status === 'ready' && listState.items.length === 0){
+    if(listState.status === 'ready' && listState.items.length === 0 && listState.featured.length === 0){
       if(countEl) countEl.textContent = t('listCount').replace('{n}', '0');
       var emptyLi = el('li', 'list-state', t('listEmpty'));
       listEl.appendChild(emptyLi);
       return;
     }
 
-    if(countEl) countEl.textContent = t('listCount').replace('{n}', String(listState.items.length));
-
-    listState.items.forEach(function(item){
-      var li = el('li', 'code-card');
-
-      var top = el('div', 'code-card-top');
-      var codeEl = el('span', 'code-card-code', item.code);
-      var copyBtn = el('button', 'icon-copy-btn');
-      copyBtn.type = 'button';
-      copyBtn.setAttribute('aria-label', t('copyBtn') + ' ' + item.code);
-      copyBtn.appendChild(copyIconSvg());
-      copyBtn.addEventListener('click', function(){
-        copyText(item.code).then(function(ok){
-          if(ok){
-            vibrate();
-            copyBtn.classList.add('copied');
-            setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1900);
-            showToast(t('copyToast'));
-          } else {
-            showToast(t('copyFailToast'));
-          }
-        });
+    var items = listState.items || [];
+    var featured = listState.featured || [];
+    if(featuredBlock && featuredListEl && featured.length > 0){
+      featuredBlock.hidden = false;
+      if(featuredCountEl) featuredCountEl.textContent = t('listCount').replace('{n}', String(featured.length));
+      featured.forEach(function(item){
+        featuredListEl.appendChild(buildCard(item, true));
       });
-      top.appendChild(codeEl);
-      top.appendChild(copyBtn);
-      li.appendChild(top);
+    }
 
-      var meta = el('div', 'code-card-meta');
-      if(item.uses != null && !isNaN(item.uses)){
-        meta.appendChild(el('span', 'chip', t('usesLabel') + ' ' + item.uses));
-      }
-      meta.appendChild(el('span', 'meta-date', item.dateText));
-      var link = el('a', 'meta-link', t('viewIssue') + ' ↗');
-      link.href = item.url;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
-      meta.appendChild(link);
-      li.appendChild(meta);
-
-      listEl.appendChild(li);
+    if(countEl) countEl.textContent = t('listCount').replace('{n}', String(items.length));
+    if(items.length === 0){
+      var emptyLi2 = el('li', 'list-state', t('listEmpty'));
+      listEl.appendChild(emptyLi2);
+      return;
+    }
+    items.forEach(function(item){
+      listEl.appendChild(buildCard(item, false));
     });
   }
 
-  function parseCodeIssue(body){
+  function labelNames(issue){
+    if(!issue || !Array.isArray(issue.labels)) return [];
+    return issue.labels.map(function(l){
+      return (typeof l === 'string' ? l : (l && l.name) || '').toLowerCase();
+    });
+  }
+
+  function isCodeIssue(issue){
+    if(!issue) return false;
+    var labels = labelNames(issue);
+    if(labels.indexOf('code') !== -1 || labels.indexOf('featured') !== -1) return true;
+    var title = String(issue.title || '');
+    return /^\[(code|share|invite)/i.test(title) || /invite code|referral code|招待コード|초대\s*코드/i.test(title);
+  }
+
+  function parseCodeIssue(issue){
+    var body = String(issue && issue.body || '');
+    var title = String(issue && issue.title || '');
     function field(name){
       var re = new RegExp('###\\s*' + name + '\\s*\\r?\\n+([^\\r\\n]+)', 'i');
       var m = body.match(re);
@@ -1186,43 +1315,71 @@ h1,h2,h3,p,ul,ol{margin-top:0}
     }
     var rawCode = field('Invite code');
     if(!rawCode){
+      var m = body.match(/(?:invite|referral|招待|초대)\s*(?:code|コード|코드)\s*[:：\-]?\s*[*`]*([A-Za-z0-9]{4,12})[*`]*/i);
+      if(m) rawCode = m[1];
+    }
+    if(!rawCode){
+      var bt = body.match(/`([A-Za-z0-9]{4,12})`/);
+      if(bt && /\d/.test(bt[1])) rawCode = bt[1];
+    }
+    if(!rawCode){
       var lines = body.split(/\r?\n/).map(function(x){ return x.trim(); }).filter(Boolean);
       for(var i = 0; i < lines.length; i++){
-        if(/^[A-Za-z0-9]{4,12}$/.test(lines[i])){ rawCode = lines[i]; break; }
+        if(/^[A-Za-z0-9]{4,12}$/.test(lines[i]) && /\d/.test(lines[i])){ rawCode = lines[i]; break; }
       }
+    }
+    if(!rawCode){
+      var tm = title.match(/\[(?:code|share)[^\]]*\]\s*[^A-Za-z0-9]{0,24}([A-Za-z0-9]{4,12})\b/i);
+      if(tm) rawCode = tm[1];
     }
     var code = String(rawCode || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase();
     if(code.length < 4 || code.length > 12) return null;
+
     var usesRaw = field('Uses left') || field('Remaining uses') || field('Uses');
-    var m = usesRaw.match(/\d+/);
-    var uses = m ? Math.max(0, parseInt(m[0], 10)) : null;
-    return { code: code, uses: uses };
+    var uses = null;
+    if(usesRaw){
+      var um = usesRaw.match(/\d+/);
+      if(um) uses = Math.max(0, parseInt(um[0], 10));
+    }
+    if(uses == null){
+      var um2 = body.match(/(\d{1,3})\s*(?:uses?\s*(?:left|remaining)|remaining\s*uses?|회\s*남음|回)/i)
+             || body.match(/(?:uses?\s*left|remaining|남은\s*(?:횟수|횟)|残り)\D{0,14}(\d{1,3})/i);
+      if(um2) uses = Math.max(0, parseInt(um2[1], 10));
+    }
+
+    var featuredChecked = /^\s*-\s*\[[xX]\][^\r\n]*Used\s+6ZMULE\s+first/im.test(body);
+    return { code: code, uses: uses, featured: featuredChecked };
   }
 
   function normalizeIssue(issue){
-    if(!issue || issue.pull_request || !issue.body) return null;
-    var parsed = parseCodeIssue(issue.body);
+    if(!issue || issue.pull_request) return null;
+    if(!isCodeIssue(issue)) return null;
+    var parsed = parseCodeIssue(issue);
     if(!parsed) return null;
+    var createdAt = 0;
     var dateText = '';
     if(issue.created_at){
       var d = new Date(issue.created_at);
-      if(!isNaN(d.getTime())) dateText = d.toISOString().slice(0, 10);
+      if(!isNaN(d.getTime())){
+        createdAt = d.getTime();
+        dateText = d.toISOString().slice(0, 10);
+      }
     }
+    var hasFeaturedLabel = labelNames(issue).indexOf('featured') !== -1;
+    var now = Date.now();
+    var featured = (parsed.featured || hasFeaturedLabel) && createdAt > 0 && (now - createdAt) >= 0 && (now - createdAt) < FEATURED_TTL_MS;
     return {
       code: parsed.code,
       uses: parsed.uses,
       url: issue.html_url || ISSUES_URL,
-      dateText: dateText
+      dateText: dateText,
+      createdAt: createdAt,
+      featured: featured
     };
   }
 
   function loadIssues(){
-    if(!/^https?:$/.test(location.protocol)){
-      // Local preview / file:// — try the real API anyway only if online; otherwise show empty state
-      listState = { status: 'loading', items: [] };
-      renderList();
-    }
-    listState = { status: 'loading', items: [] };
+    listState = { status: 'loading', items: [], featured: [] };
     renderList();
 
     fetch(API_URL, { headers: { 'Accept': 'application/vnd.github+json' } })
@@ -1234,20 +1391,22 @@ h1,h2,h3,p,ul,ol{margin-top:0}
         if(!Array.isArray(data)) throw new Error('Unexpected response');
         var seen = {};
         seen[FEATURED_CODE] = true;
-        var items = [];
+        var all = [];
         for(var i = 0; i < data.length; i++){
           var item = normalizeIssue(data[i]);
           if(!item || seen[item.code]) continue;
           seen[item.code] = true;
-          items.push(item);
+          all.push(item);
         }
-        items.sort(function(a, b){ return (b.dateText || '').localeCompare(a.dateText || ''); });
-        listState = { status: 'ready', items: items.slice(0, 30) };
+        all.sort(function(a, b){ return (b.createdAt || 0) - (a.createdAt || 0); });
+        var featuredItems = all.filter(function(x){ return x.featured; });
+        var regularItems = all.filter(function(x){ return !x.featured; });
+        listState = { status: 'ready', items: regularItems.slice(0, 30), featured: featuredItems.slice(0, 10) };
         renderList();
       })
       .catch(function(err){
         if(window.console && console.warn) console.warn('Muse Code Hub: issue list unavailable', err);
-        listState = { status: 'error', items: [] };
+        listState = { status: 'error', items: [], featured: [] };
         renderList();
       });
   }

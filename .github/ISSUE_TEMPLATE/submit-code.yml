@@ -9,11 +9,14 @@ body:
         Thanks for sharing! Your code will be added to the exchange list on the page after review.
 
         **Do not include personal information** (name, email, phone number). Just your invite code and remaining uses.
+
+        **Featured 24h rule** — 가입 48시간 이내라 먼저 6ZMULE을 입력하신 분은 등록 시 맨 아래 체크박스를 체크해 주시면 Featured 상단(24시간)에 먼저 올려 드려요! · 登録48時間以内の方へ：先に 6ZMULE を入力してくださった方は、登録時にチェックを入れると24時間 Featured 上段に掲載します！
+        Just joined (within 48h)? If you redeemed 6ZMULE first, check the box at the bottom to get a 24h Featured spot right below the pinned code.
   - type: input
     id: code
     attributes:
       label: Invite code
-      description: Your Meta Muse invite code (letters and numbers only).
+      description: Your Meta Muse invite code (letters and numbers only, 6 characters — e.g. 6ZMULE).
       placeholder: ABC123
     validations:
       required: true
@@ -21,7 +24,7 @@ body:
     id: uses
     attributes:
       label: Uses left
-      description: How many uses are still left on your code? (numbers only)
+      description: How many uses are still left on your code? (numbers only; codes are capped, often 30 uses)
       placeholder: "20"
     validations:
       required: true
@@ -29,7 +32,15 @@ body:
     id: note
     attributes:
       label: Note (optional)
-      description: Language, expiry, or anything else you want to add.
+      description: Language, expiry, or anything else you want to add. No personal information.
       placeholder: optional
     validations:
       required: false
+  - type: checkboxes
+    id: featured
+    attributes:
+      label: Featured 24h spot (optional)
+      description: Check this only if you signed up within 48 hours and redeemed 6ZMULE first. Featured submissions are shown above the regular list for 24 hours from the submission time (self-declared).
+      options:
+        - label: Used 6ZMULE first (request 24h Featured spot)
+          required: false
