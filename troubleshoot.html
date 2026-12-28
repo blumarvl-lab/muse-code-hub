@@ -465,12 +465,20 @@ html:not([lang="ko"]) body *{word-break:normal}
   .lang-tab{flex:1 1 0;padding:0 8px}
   .ticket-actions .btn{flex:1 1 100%}
   .badge-status{font-size:.72rem;letter-spacing:-.01em}
-  .compare th,.compare td{padding:10px 8px;font-size:.82rem}
-  .compare thead th{font-size:.72rem}
+  .table-wrap{overflow-x:visible}
+  .compare{display:block;font-size:.9rem}
+  .compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .compare tbody{display:block}
+  .compare tbody tr{display:block;padding:14px 14px 8px;border-bottom:1px solid var(--line)}
+  .compare tbody tr:last-child{border-bottom:0}
+  .compare tbody th,.compare tbody td{display:block;width:auto !important}
+  .compare tbody th{font-size:.98rem;padding:0 0 10px;border-bottom:0}
+  .compare tbody td{color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+  .compare tbody td::before{content:attr(data-col);display:block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .compare tbody tr:nth-child(2) td:first-of-type{font-weight:600}
 }
 @media (max-width:380px){
   .lang-tab{font-size:.8rem;padding:0 6px}
-  .compare{font-size:.78rem}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
@@ -587,18 +595,18 @@ html:not([lang="ko"]) body *{word-break:normal}
           <tbody>
             <tr>
               <th scope="row" data-i18n="r1Label">무엇을 해 주나요</th>
-              <td data-i18n="r1Muse">내 클라우드 컴퓨터에서 웹사이트를 직접 돌아다니며 예약·구매·환불 같은 일을 끝내는 개인 AI 에이전트(앱을 닫아도 계속 작업)</td>
-              <td data-i18n="r1Chat">물어보면 답하는 범용 대화 AI. 글쓰기·요약·번역·아이디어·검색에 강함(에이전트 기능은 유료 플랜 중심)</td>
+              <td data-col="Meta Muse" data-i18n="r1Muse">내 클라우드 컴퓨터에서 웹사이트를 직접 돌아다니며 예약·구매·환불 같은 일을 끝내는 개인 AI 에이전트(앱을 닫아도 계속 작업)</td>
+              <td data-col="ChatGPT" data-i18n="r1Chat">물어보면 답하는 범용 대화 AI. 글쓰기·요약·번역·아이디어·검색에 강함(에이전트 기능은 유료 플랜 중심)</td>
             </tr>
             <tr>
               <th scope="row" data-i18n="r2Label">요금과 무료로 쓰는 법</th>
-              <td data-i18n="r2Muse">무료 플랜 + 유료 $20/$100·월. 가입 후 48시간 이내 초대코드를 넣으면 10억 Muse 토큰을 1회 추가 지급(코드당 사용 횟수 제한, 무제한 아님)</td>
-              <td data-i18n="r2Chat">무료 플랜 + 유료 $8/$20·월. 초대코드 없이 이메일 가입 후 바로 사용</td>
+              <td data-col="Meta Muse" data-i18n="r2Muse">무료 플랜 + 유료 $20/$100·월. 가입 후 48시간 이내 초대코드를 넣으면 10억 Muse 토큰을 1회 추가 지급(코드당 사용 횟수 제한, 무제한 아님)</td>
+              <td data-col="ChatGPT" data-i18n="r2Chat">무료 플랜 + 유료 $8/$20·월. 초대코드 없이 이메일 가입 후 바로 사용</td>
             </tr>
             <tr>
               <th scope="row" data-i18n="r3Label">이럴 때 고르세요</th>
-              <td data-i18n="r3Muse">일을 통째로 맡겨 결과를 받고 싶을 때(Muse 지원 국가가 조건)</td>
-              <td data-i18n="r3Chat">질문·글쓰기·정리·학습처럼 대화가 중심일 때</td>
+              <td data-col="Meta Muse" data-i18n="r3Muse">일을 통째로 맡겨 결과를 받고 싶을 때(Muse 지원 국가가 조건)</td>
+              <td data-col="ChatGPT" data-i18n="r3Chat">질문·글쓰기·정리·학습처럼 대화가 중심일 때</td>
             </tr>
           </tbody>
         </table>
