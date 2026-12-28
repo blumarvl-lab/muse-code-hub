@@ -1,0 +1,72 @@
+# Muse Code Hub — Meta Muse Invite Code Exchange (KO · EN · 日本語)
+
+**Live page:** https://blumarvl-lab.github.io/muse-code-hub/
+
+**Featured Meta Muse invite code (confirmed 2026-12-28): `6ZMULE` — 26 uses left**
+
+> Includes my invite code — both sides receive 1 billion Muse tokens.
+
+A clean, mobile-friendly exchange hub for **Meta Muse invite codes** (also searched as Meta Muse referral code). The pinned code `6ZMULE` stays at the top, and visitors can share their own codes through GitHub Issues.
+
+---
+
+## Featured code — `6ZMULE`
+
+- **Status:** `26 uses left · 2026-12-28 confirmed` (first come, first served — closes when the remaining uses run out; **not** unlimited)
+- **Disclosure:** Includes my invite code — both sides receive 1 billion Muse tokens.
+- **Sign up:** https://muse.ai/join
+
+### How to redeem a Meta Muse invite code (within 48 hours of signing up)
+
+1. **Sign up** at https://muse.ai/join on the web, or install the Meta Muse app and sign in.
+2. **Within 48 hours of signing up**, open the redeem screen:
+   - **Web (muse.ai):** Settings → General → Usage → Redeem invite code
+   - **App (mobile):** Settings → Redeem referral code
+3. Enter **`6ZMULE`** and confirm. Both sides receive 1 billion Muse tokens.
+
+> **Important:** An invite code can only be entered within **48 hours** of signing up. Redeem it right after joining. The code is limited to its remaining uses and tokens are not unlimited. Redemption terms follow Muse's own policy.
+
+---
+
+## 한국어 — 메타 뮤즈(Meta Muse) 초대코드
+
+**메타 뮤즈 초대코드 / 추천인 코드: `6ZMULE`** (2026-12-28 확인 · 26회 남음)
+
+- 가입 후 **48시간 이내**에 초대코드를 입력하면 나와 가입한 분 모두 **10억(1 billion) Muse 토큰**을 받습니다.
+- 가입: https://muse.ai/join
+- 입력 위치: 웹 `Settings → General → Usage → Redeem invite code` / 앱 `Settings → Redeem referral code`
+- 선착순 코드이며 남은 26회가 소진되면 마감됩니다. "무제한"이 아닙니다.
+- 내 초대코드가 포함되어 있습니다 — 나와 가입한 분 모두 10억 Muse 토큰을 받습니다.
+
+## 日本語 — Meta Muse 招待コード
+
+**Meta Muse（メタ ミューズ）招待コード・紹介コード: `6ZMULE`**（2026-12-28 確認済み・残り26回）
+
+- 登録から**48時間以内**に招待コードを入力すると、双方に**10億（1 billion）Museトークン**が付与されます。
+- 登録: https://muse.ai/join
+- 入力場所: Web `Settings → General → Usage → Redeem invite code` ／ アプリ `Settings → Redeem referral code`
+- 先着順のコードで、残り26回がなくなると終了します。「無制限」ではありません。
+- 私の招待コードを含みます — 双方に10億 Museトークンが付与されます。
+
+---
+
+## Code exchange — submit your code
+
+1. Open a new issue with the **Submit your code** template:
+   https://github.com/blumarvl-lab/muse-code-hub/issues/new?template=submit-code.yml
+2. Fill in **Invite code** and **Uses left** (optionally a short note). Please do **not** include personal information (name, email, phone number).
+3. After review, the code is added to the exchange list on the page. **`6ZMULE` stays pinned at the top.**
+
+The exchange list on the page is loaded live from open GitHub Issues labeled `code`. Codes are submitted by visitors and are not verified or guaranteed by this page.
+
+---
+
+## Search keywords / 검색어 / 検索キーワード
+
+Meta Muse invite code · Meta Muse referral code · Meta Muse invite code 6ZMULE · Meta Muse 1 billion tokens · Meta Muse 48 hours · muse.ai/join · invite code exchange · Muse 招待コード · Meta Muse 招待コード · メタミューズ 招待コード · 招待コード 交換 · 메타 뮤즈 초대코드 · 메타 뮤즈 추천인 코드 · 메타 뮤즈 10억 토큰 · 뮤즈 초대코드 · 뮤즈 코드 입력 · 48시간 이내 입력
+
+## Notes
+
+- This is a static page (single `index.html`) hosted on GitHub Pages. It collects no personal information and sets no tracking cookies.
+- This is an independent page and is not affiliated with Meta Muse.
+- Languages: 한국어 / English / 日本語 (auto-detected from the browser; fallback 한국어). Switch with the tabs or `?lang=ko|en|ja`.

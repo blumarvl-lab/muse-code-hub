@@ -1,0 +1,35 @@
+name: Submit your code
+description: Share your Meta Muse invite code on the Muse Code Hub exchange list.
+title: "[Code] "
+labels: ["code"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! Your code will be added to the exchange list on the page after review.
+
+        **Do not include personal information** (name, email, phone number). Just your invite code and remaining uses.
+  - type: input
+    id: code
+    attributes:
+      label: Invite code
+      description: Your Meta Muse invite code (letters and numbers only).
+      placeholder: ABC123
+    validations:
+      required: true
+  - type: input
+    id: uses
+    attributes:
+      label: Uses left
+      description: How many uses are still left on your code? (numbers only)
+      placeholder: "20"
+    validations:
+      required: true
+  - type: input
+    id: note
+    attributes:
+      label: Note (optional)
+      description: Language, expiry, or anything else you want to add.
+      placeholder: optional
+    validations:
+      required: false
