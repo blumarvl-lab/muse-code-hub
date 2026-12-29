@@ -4,7 +4,7 @@
 
 **Troubleshooting guide (48h expired · invite code not working · Muse vs ChatGPT):** https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html
 
-**Featured Meta Muse invite code (confirmed 2026-12-28): `6ZMULE` — 26 uses left**
+**Featured Meta Muse invite code: `6ZMULE` — remaining uses drop over time (first come, first served)**
 
 > Includes my invite code — both sides receive 1 billion Muse tokens.
 
@@ -14,7 +14,7 @@ A clean, mobile-friendly exchange hub for **Meta Muse invite codes** (also searc
 
 ## Featured code — `6ZMULE`
 
-- **Status:** `26 uses left · 2026-12-28 confirmed` (first come, first served — closes when the remaining uses run out; **not** unlimited)
+- **Status:** remaining uses drop over time · first come, first served — the code closes when they run out; **not** unlimited (updated 2026-12-29)
 - **Disclosure:** Includes my invite code — both sides receive 1 billion Muse tokens.
 - **Sign up:** https://muse.ai/join
 
@@ -32,34 +32,34 @@ A clean, mobile-friendly exchange hub for **Meta Muse invite codes** (also searc
 
 ## 한국어 — 메타 뮤즈(Meta Muse) 초대코드
 
-**메타 뮤즈 초대코드 / 추천인 코드: `6ZMULE`** (2026-12-28 확인 · 26회 남음)
+**메타 뮤즈 초대코드 / 추천인 코드: `6ZMULE`** (남은 횟수는 수시로 줄어듦 · 선착순)
 
 - 가입 후 **48시간 이내**에 초대코드를 입력하면 나와 가입한 분 모두 **10억(1 billion) Muse 토큰**을 받습니다.
 - 가입: https://muse.ai/join
 - 입력 위치: 웹 `Settings → General → Usage → Redeem invite code` / 앱 `Settings → Redeem referral code`
-- 선착순 코드이며 남은 26회가 소진되면 마감됩니다. "무제한"이 아닙니다.
+- 선착순 코드이며 남은 횟수는 수시로 줄어들고, 소진되면 마감됩니다. "무제한"이 아닙니다.
 - 내 초대코드가 포함되어 있습니다 — 나와 가입한 분 모두 10억 Muse 토큰을 받습니다.
 
 ## 日本語 — Meta Muse 招待コード
 
-**Meta Muse（メタ ミューズ）招待コード・紹介コード: `6ZMULE`**（2026-12-28 確認済み・残り26回）
+**Meta Muse（メタ ミューズ）招待コード・紹介コード: `6ZMULE`**（残り回数は随時減少・先着順）
 
 - 登録から**48時間以内**に招待コードを入力すると、双方に**10億（1 billion）Museトークン**が付与されます。
 - 登録: https://muse.ai/join
 - 入力場所: Web `Settings → General → Usage → Redeem invite code` ／ アプリ `Settings → Redeem referral code`
-- 先着順のコードで、残り26回がなくなると終了します。「無制限」ではありません。
+- 先着順のコードで、残り回数は随時減り、なくなると終了します。「無制限」ではありません。
 - 私の招待コードを含みます — 双方に10億 Museトークンが付与されます。
 
 ---
 
 ## 简体中文 — Meta Muse 邀请码
 
-**Meta Muse 邀请码 / 推荐码：`6ZMULE`**（2026-12-28 确认 · 剩 26 次）
+**Meta Muse 邀请码 / 推荐码：`6ZMULE`**（剩余次数随时减少 · 先到先得）
 
 - 注册后 **48 小时以内**输入邀请码，你和邀请你的人双方各得 **10 亿（1 billion）Muse tokens**。
 - 注册：https://muse.ai/join
 - 输入位置：网页端 `Settings → General → Usage → Redeem invite code` ／ App `Settings → Redeem referral code`
-- 邀请码先到先得，剩余 26 次用完即止。并非“无限量”。
+- 邀请码先到先得，剩余次数会随时减少，用完即止。并非“无限量”。
 - 包含我的邀请码 — 你和通过邀请码注册的人双方各得 10 亿 Muse tokens。
 - 常见问题（48 小时过期 · 无法兑换 · 10 亿 token 未到账）：https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html?lang=zh
 
