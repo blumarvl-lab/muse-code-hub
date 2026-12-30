@@ -1,17 +1,17 @@
 name: Submit your code
-description: Share your Meta Muse invite code on the Muse Code Hub exchange list.
+description: Share your Meta Muse invite code as a post on the Muse Code Hub board.
 title: "[Code] "
 labels: ["code"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing! Your code will be added to the exchange list on the page after review.
+        Thanks for sharing! After review, your code appears **as a post on the board (게시글)** of the page. It is never shown as a notice — the only notice is the pinned **6ZMULE** notice at the top.
 
         **Do not include personal information** (name, email, phone number). Just your invite code and remaining uses.
 
-        **Featured 24h rule** — 가입 48시간 이내라 먼저 6ZMULE을 입력하신 분은 등록 시 맨 아래 체크박스를 체크해 주시면 Featured 상단(24시간)에 먼저 올려 드려요! · 登録48時間以内の方へ：先に 6ZMULE を入力してくださった方は、登録時にチェックを入れると24時間 Featured 上段に掲載します！
-        Just joined (within 48h)? If you redeemed 6ZMULE first, check the box at the bottom to get a 24h Featured spot right below the pinned code.
+        **Featured 24h rule** — 가입 48시간 이내라 먼저 6ZMULE을 입력하신 분은 등록 시 맨 아래 체크박스를 체크해 주시면 Featured 게시글(24시간)로 먼저 올려 드려요! · 登録48時間以内の方へ：先に 6ZMULE を入力してくださった方は、登録時にチェックを入れると24時間 Featured 投稿として掲載します！
+        Just joined (within 48h)? If you redeemed 6ZMULE first, check the box at the bottom to get a 24h Featured post at the top of the board.
   - type: input
     id: code
     attributes:
@@ -40,7 +40,7 @@ body:
     id: featured
     attributes:
       label: Featured 24h spot (optional)
-      description: Check this only if you signed up within 48 hours and redeemed 6ZMULE first. Featured submissions are shown above the regular list for 24 hours from the submission time (self-declared).
+      description: Check this only if you signed up within 48 hours and redeemed 6ZMULE first. Featured posts are shown above the regular posts for 24 hours from the submission time (self-declared).
       options:
         - label: Used 6ZMULE first (request 24h Featured spot)
           required: false
