@@ -1,78 +1,41 @@
-# Muse Code Hub — Meta Muse Invite Code Notice Board (KO · EN · 日本語 · 简体中文 · Español)
+# Pickle Invite — 피클 초대 링크 공지 페이지
 
 **Live page:** https://blumarvl-lab.github.io/muse-code-hub/
 
-**Troubleshooting guide (48h expired · invite code not working · Muse vs ChatGPT):** https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html
+> 참고: 저장소 이름(`muse-code-hub`)과 Pages 주소는 이전 프로젝트에서 쓰던 그대로입니다. 페이지 내용은 2026-12-30에 **Pickle 초대 링크 공지**로 전환했습니다.
 
-**Pinned notice: Meta Muse invite code `6ZMULE` — remaining uses drop over time (first come, first served)**
+## 이 페이지가 안내하는 것
 
-> Includes my invite code — both sides receive 1 billion Muse tokens.
+- **초대 링크:** https://pickle.com/i/4ND3G69DCDBM (초대 코드 `4ND3G69DCDBM`)
+- **혜택:** 아래 링크로 가입하면 초대한 저와 가입하신 분 양쪽 모두 '전체 초기화 티켓'을 받을 수 있습니다. (정확한 지급 장수는 앱 내 초대 화면 기준)
+- **남은 횟수:** 3회 (2026-12-30 본인 확인 기준 · 선착순, 수시로 줄어들 수 있음)
+- **사용 가능:** iOS / Android
+- **후기:** 직접 써 본 AI 비서 중 제일 만족스러웠습니다.
+- **대가성 고지:** 추천인에게도 혜택이 돌아가는 초대 링크입니다.
 
-A static notice board for the **Meta Muse invite code `6ZMULE`**. The page is built around two separate things:
+금액·기간에 대한 확인되지 않은 표현(예: 쿠폰 금액, "즉시 사용", "무제한" 등)은 쓰지 않았습니다.
 
-1. **공지사항 / Notice board** — `6ZMULE` is the pinned notice at the very top. It is a notice, not a post, and never moves down.
-2. **게시판 / Board** — codes shared by other people are shown as **posts** (loaded live from open GitHub Issues). They are posts, never notices.
+## 구성
 
----
+- 단일 정적 페이지(`index.html`) — 한국어 / English 전환 (`?lang=ko|en`, 상단 언어 버튼), 다크 모드 없음(밝은 종이 배경), Pretendard 1개 CSS 외 외부 의존성 없음. 광고·추적기·쿠키 없음.
+- 초대 링크 · 초대 코드 · 큰 링크 표시, **링크 복사** 버튼(복사 시 "복사됨" + 토스트), **초대 링크 열기** 버튼
+- 3단계 안내(링크 열기 → 가입 완료 → 양쪽에 전체 초기화 티켓 지급), 꼭 확인하세요 3항목, FAQ 3문항(details/summary)
+- SEO: `<title>`·meta description·canonical·hreflang(ko/en)·Open Graph/Twitter 카드(`og.png`, 1200×630)·JSON-LD(`WebSite` + `FAQPage`)·`sitemap.xml`·`robots.txt`
+- `404.html` → Pages 루트가 아닌 경로로 들어왔을 때 `/muse-code-hub/`로 이동
 
-## The pinned notice — `6ZMULE`
+## 파일
 
-- **Status:** remaining uses drop over time · first come, first served — the code closes when they run out; **not** unlimited (updated 2026-12-30)
-- **Disclosure:** Includes my invite code — both sides receive 1 billion Muse tokens.
-- **Sign up:** https://muse.ai/join
-- **How to redeem (within 48 hours of signing up):**
-  1. Sign up at https://muse.ai/join or in the Meta Muse app.
-  2. Open the redeem screen — **Web (muse.ai):** Settings → General → Usage → Redeem invite code · **App (mobile):** Settings → Redeem referral code
-  3. Enter **`6ZMULE`** and confirm. Both sides receive 1 billion Muse tokens.
-- **Please check:** an invite code can only be entered within **48 hours** of signing up; it is entered **once** and grants 1B tokens once to both the inviter and the new user; first come, first served (not unlimited); terms follow Muse's own policy.
-- Troubleshooting: https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html (48h expired · code not working · Muse vs ChatGPT)
-
-The notice board also lists three operator notices (collapsible): other people's codes are posts (not notices), we don't print a remaining-uses number, and the troubleshooting guide.
-
----
-
-## The board — other people's codes are posts
-
-- The post list is read live from open GitHub Issues:
-  `https://api.github.com/repos/blumarvl-lab/muse-code-hub/issues?state=open&per_page=100&sort=created&direction=desc`
-  Issues labeled `code` (or `featured`) are posts; the newest comes first. `6ZMULE` is excluded from the board by design and is also de-duplicated by code.
-- Each post shows: issue number (`#46`), the code, a one-tap copy button, a `Post` chip, the uses left as reported by the poster, the date and a link to the GitHub issue.
-- **Search box:** filter posts by code (e.g. `5O`) or issue number; the post count updates (`36 posts` → `1 result`).
-- **Featured 24h posts:** if a submitter ticked “Used 6ZMULE first” (or an issue has the `featured` label) within 24 hours of submission, the post is shown in a “Featured posts · 24 hours” group at the top of the board — still a post, never a notice.
-- **Submit your code:** opens the GitHub issue form (`?template=submit-code.yml`).
-- If the API call fails, the page falls back to the last successful list saved in the browser (`localStorage`).
-
----
-
-## Languages
-
-한국어 · English · 日本語 · 简体中文 · Español — auto-detected from the browser (`?lang=ko|en|ja|zh|es` also works; the choice is remembered). The language tabs sit in the top bar; dark mode is available too.
-
-## SEO
-
-- `<title>`: “Muse 초대코드 6ZMULE · Meta Muse Invite Code 공지 (2026-12-30)” (localized per language in JS)
-- meta description, keywords, canonical, hreflang (`ko`, `en`, `ja`, `zh-CN`, `es`, `x-default`)
-- Open Graph + Twitter `summary_large_image` with `og.png` (1200×630)
-- JSON-LD: `WebSite` + `FAQPage` (including “Is 6ZMULE a post? — No…”)
-- `sitemap.xml` (with `es` alternate) and `robots.txt`
-- No ads, no trackers, no cookies. One CSS font (Pretendard via jsDelivr); no build step, no framework.
-
-## Files
-
-| File | Purpose |
+| 파일 | 내용 |
 |---|---|
-| `index.html` | The notice board + board page (single file, inline CSS/JS) |
-| `troubleshoot.html` | Troubleshooting guide (kept unchanged, linked from the notice) |
-| `og.png` | Social preview image (1200×630) |
-| `sitemap.xml`, `robots.txt`, `404.html`, `favicon.svg` | SEO / hosting helpers |
-| `.github/ISSUE_TEMPLATE/submit-code.yml` | “Submit your code” GitHub issue form (posts) |
+| `index.html` | Pickle 초대 링크 공지 페이지 (본문·스타일·스크립트 포함) |
+| `og.png` | 1200×630 공유 카드 이미지 |
+| `favicon.svg` | 초록 바탕 티켓 아이콘 |
+| `404.html` | `/muse-code-hub/`로 리다이렉트 |
+| `sitemap.xml` | 메인 페이지 1건 |
+| `robots.txt` | 전체 허용 + sitemap |
 
-## Notes
+## 이전 상태와 되돌리는 법
 
-- This is a static page hosted on GitHub Pages. It collects no personal information and sets no tracking cookies.
-- This is an independent page and is not affiliated with Meta Muse.
-- Posts are submitted by visitors. The page does not verify or guarantee any code; remaining uses are as reported by the poster.
-
-## Search keywords / 검색어 / 検索キーワード / 关键词 / palabras clave
-
-Meta Muse invite code · Meta Muse referral code · Meta Muse invite code 6ZMULE · Meta Muse 1 billion tokens · Meta Muse 48 hours · muse.ai/join · invite code exchange · Muse 招待コード · Meta Muse 招待コード · メタミューズ 招待コード · 招待コード 交換 · 메타 뮤즈 초대코드 · 메타 뮤즈 추천인 코드 · 메타 뮤즈 10억 토큰 · 뮤즈 초대코드 · 뮤즈 코드 입력 · 48시간 이내 입력 · 메타 뮤즈 48시간 지남 · 뮤즈 초대코드 입력 안 됨 · 10억 토큰 안 들어옴 · Meta Muse 48 hours expired · Muse invite code not working · Muse 招待コード 入力できない · 메타 뮤즈 vs 챗GPT · Meta Muse vs ChatGPT · Meta Muse 邀请码 · 邀请码交换 · 48小时过期 · 10亿token · 无法兑换 · Meta Muse 邀请码 无法兑换 · Meta Muse vs ChatGPT 区别 · código de invitación Meta Muse · código de referido Muse · Muse invite code notice
+- 바로 이전 커밋: `80abd66455ae755287be4908cf2009710cf48d3e` (2026-12-30 09:43 KST · 이전 공지판 상태)
+- 전환 커밋을 되돌리려면: `git revert <전환 커밋 해시>` 후 `main`에 푸시 (GitHub Pages가 자동 재배포).
+- Pages 자체를 내리려면: 저장소 **Settings → Pages → Build and deployment → Branch: None**(또는 `gh api -X DELETE repos/blumarvl-lab/muse-code-hub/pages`). 저장소는 그대로 남습니다.

@@ -7,20 +7,6 @@
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://blumarvl-lab.github.io/muse-code-hub/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://blumarvl-lab.github.io/muse-code-hub/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blumarvl-lab.github.io/muse-code-hub/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blumarvl-lab.github.io/muse-code-hub/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://blumarvl-lab.github.io/muse-code-hub/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://blumarvl-lab.github.io/muse-code-hub/"/>
-  </url>
-  <url>
-    <loc>https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://blumarvl-lab.github.io/muse-code-hub/troubleshoot.html"/>
   </url>
 </urlset>
