@@ -255,6 +255,32 @@
   }
   .disclosure svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--green-dark)}
 
+  /* invite card preview */
+  .card-preview{padding:44px 0 8px}
+  .card-preview .sec-title{margin-bottom:8px}
+  .preview-sub{margin:0 0 22px;font-size:.98rem;font-weight:600;color:var(--muted);line-height:1.6}
+  .preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+  .preview-card{
+    position:relative;display:block;overflow:hidden;border-radius:24px;
+    background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+    text-decoration:none;color:inherit;
+    transition:transform .14s ease, box-shadow .14s ease;
+  }
+  .preview-card:hover{transform:translateY(-4px);box-shadow:0 30px 66px -30px rgba(49,38,17,.42)}
+  .preview-card:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .preview-card img{display:block;width:100%;height:auto;aspect-ratio:895/1120;background:var(--paper-2)}
+  .preview-cta{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:14px 18px;background:var(--card);border-top:1px solid var(--line);
+    font-size:.95rem;font-weight:800;letter-spacing:-.01em;
+  }
+  .preview-cta .arrow{
+    flex:none;width:30px;height:30px;border-radius:50%;
+    display:grid;place-items:center;background:var(--green);color:#fff;
+  }
+  .preview-cta .arrow svg{width:15px;height:15px}
+  .preview-card:hover .preview-cta .arrow{background:var(--green-dark)}
+
   /* steps */
   .steps{padding:56px 0 8px}
   .sec-title{margin:0 0 22px;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:-.03em}
@@ -332,6 +358,8 @@
 
   @media (max-width:720px){
     .steps-grid{grid-template-columns:1fr}
+    .preview-grid{grid-template-columns:1fr}
+    .card-preview{padding-top:36px}
     .hero{padding-top:44px}
     .hero-leaf{width:100px;height:100px;right:-14px;top:26px;opacity:.8}
     .hero-leaf2{display:none}
@@ -425,6 +453,23 @@
           <span data-i18n="disclosure">추천인에게도 혜택이 돌아가는 초대 링크입니다 — 가입을 마치시면 저도 전체 초기화 티켓 1장을 받습니다.</span>
         </p>
       </article>
+    </div>
+  </section>
+
+  <section class="card-preview" aria-labelledby="preview-title">
+    <div class="wrap">
+      <h2 class="sec-title" id="preview-title" data-i18n="previewTitle">초대 카드 미리보기</h2>
+      <p class="preview-sub" data-i18n="previewSub">카드를 누르면 바로 피클 초대 링크가 열려요.</p>
+      <div class="preview-grid">
+        <a class="preview-card" href="https://pickle.com/i/4ND3G69DCDBM" target="_blank" rel="noopener noreferrer" id="preview-card-ko" aria-label="피클(Pickle) 초대 카드 (한국어) — 클릭하면 초대 링크가 열립니다">
+          <img src="./assets/pickle_invite_5of5_ko.png" width="895" height="1120" loading="lazy" decoding="async" alt="피클(Pickle) 초대 카드 — 전체 초기화 티켓 1장씩! · 남은 초대장 5/5장 · 선착순 (12/30 본인 확인) · pickle.com/i/4ND3G69DCDBM">
+          <span class="preview-cta"><span data-i18n="previewCtaKo">한국어 카드 · 초대 링크 열기</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span>
+        </a>
+        <a class="preview-card" href="https://pickle.com/i/4ND3G69DCDBM" target="_blank" rel="noopener noreferrer" id="preview-card-en" aria-label="Pickle invite card (English) — opens the invite link">
+          <img src="./assets/pickle_invite_5of5_en.png" width="895" height="1120" loading="lazy" decoding="async" alt="Pickle invite card — 1 Full Reset Ticket Each · 5/5 invites left · pickle.com/i/4ND3G69DCDBM">
+          <span class="preview-cta"><span data-i18n="previewCtaEn">English card · Open invite link</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -537,6 +582,10 @@
       usesLeft: "남은 초대장 5/5장 (2026-12-30 본인 확인 · 선착순)",
       platform: "사용 가능: iOS / Android",
       disclosure: "추천인에게도 혜택이 돌아가는 초대 링크입니다 — 가입을 마치시면 저도 전체 초기화 티켓 1장을 받습니다.",
+      previewTitle: "초대 카드 미리보기",
+      previewSub: "카드를 누르면 바로 피클 초대 링크가 열려요.",
+      previewCtaKo: "한국어 카드 · 초대 링크 열기",
+      previewCtaEn: "English card · Open invite link",
       stepsTitle: "이렇게 사용해요",
       step1Title: "초대 링크 열기",
       step1Body: "위의 초대 링크를 눌러 피클(Pickle) 초대장을 엽니다.",
@@ -579,6 +628,10 @@
       usesLeft: "5/5 invites left (owner-checked Dec 30, 2026 · first come, first served)",
       platform: "Available on iOS & Android",
       disclosure: "This is a referral link — I also receive 1 Full reset ticket when you sign up.",
+      previewTitle: "Invite card preview",
+      previewSub: "Tap a card to open the Pickle invite link right away.",
+      previewCtaKo: "Korean card · Open invite link",
+      previewCtaEn: "English card · Open invite link",
       stepsTitle: "How it works",
       step1Title: "Open the invite link",
       step1Body: "Tap the invite link above to open the Pickle invite page.",

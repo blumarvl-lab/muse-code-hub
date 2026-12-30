@@ -19,6 +19,7 @@
 
 - 단일 정적 페이지(`index.html`) — 한국어 / English 전환 (`?lang=ko|en`, 상단 언어 버튼), 다크 모드 없음(밝은 종이 배경), Pretendard 1개 CSS 외 외부 의존성 없음. 광고·추적기·쿠키 없음.
 - 초대 링크 · 초대 코드 · 큰 링크 표시, **링크 복사** 버튼(복사 시 "복사됨" + 토스트), **초대 링크 열기** 버튼
+- **초대 카드 미리보기 2종**(`assets/pickle_invite_5of5_ko.png` · `assets/pickle_invite_5of5_en.png`) — 카드 이미지를 누르면 `https://pickle.com/i/4ND3G69DCDBM`로 바로 이동(새 탭)
 - 3단계 안내(링크 열기 → 가입 완료 → 친구와 나 둘 다 전체 초기화 티켓 1장씩 지급), 꼭 확인하세요 3항목, FAQ 3문항(details/summary)
 - SEO: `<title>`·meta description·canonical·hreflang(ko/en)·Open Graph/Twitter 카드(`og.png`, 1200×630)·JSON-LD(`WebSite` + `FAQPage`)·`sitemap.xml`·`robots.txt`
 - `404.html` → Pages 루트가 아닌 경로로 들어왔을 때 `/muse-code-hub/`로 이동
@@ -29,6 +30,8 @@
 |---|---|
 | `index.html` | Pickle 초대 링크 공지 페이지 (본문·스타일·스크립트 포함) |
 | `og.png` | 1200×630 공유 카드 이미지 |
+| `assets/pickle_invite_5of5_ko.png` | 895×1120 초대 카드 이미지 (한국어, 5/5장 · 1장씩) — 페이지 카드 프리뷰 + GitHub 댓글용 raw 이미지 |
+| `assets/pickle_invite_5of5_en.png` | 895×1120 초대 카드 이미지 (English, 5/5 invites left · 1 Full Reset Ticket Each) |
 | `favicon.svg` | 초록 바탕 티켓 아이콘 |
 | `404.html` | `/muse-code-hub/`로 리다이렉트 |
 | `sitemap.xml` | 메인 페이지 1건 |
