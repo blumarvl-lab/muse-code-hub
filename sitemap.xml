@@ -2,11 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://blumarvl-lab.github.io/muse-code-hub/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://blumarvl-lab.github.io/muse-code-hub/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://blumarvl-lab.github.io/muse-code-hub/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://blumarvl-lab.github.io/muse-code-hub/"/>
   </url>
 </urlset>
